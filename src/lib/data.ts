@@ -3,7 +3,7 @@ import { PlaceHolderImages } from '@/lib/placeholder-images';
 const profileImage = PlaceHolderImages.find((img) => img.id === 'profile');
 
 export const portfolioData = {
-  name: 'Alex Doe',
+  name: 'Teja',
   address: 'Mountain View, CA',
   email: 'alex.doe@example.com',
   phone: '+1 234 567 890',
