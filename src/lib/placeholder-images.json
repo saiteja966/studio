@@ -3,8 +3,8 @@
     {
       "id": "profile",
       "description": "A placeholder for the user's profile picture.",
-      "imageUrl": "https://picsum.photos/seed/1/400/400",
-      "imageHint": "profile portrait"
+      "imageUrl": "https://picsum.photos/seed/10/400/400",
+      "imageHint": "software developer"
     }
   ]
 }
